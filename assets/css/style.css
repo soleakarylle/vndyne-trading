@@ -1,0 +1,58 @@
+
+body {
+    font-family: 'Georgia', serif;
+    margin: 0;
+    background: #f4f4f4;
+    display: flex;
+    justify-content: center;
+}
+.container {
+    width: 90%;
+    max-width: 1100px;
+    text-align: justify;
+}
+header {
+    text-align: center;
+    padding: 20px 0;
+}
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    color: #333;
+}
+.search-bar, .filters {
+    text-align: center;
+    margin: 15px 0;
+}
+.card {
+    background: white;
+    margin: 10px 0;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.tag {
+    display: inline-block;
+    padding: 3px 8px;
+    margin: 3px;
+    font-size: 12px;
+    border-radius: 5px;
+    background: #ddd;
+}
+.nft {
+    background: #ffcccc;
+}
+.collapsible {
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+}
+.content {
+    display: none;
+}
+@media (max-width: 768px) {
+    .container {
+        width: 95%;
+    }
+}
